@@ -10,8 +10,8 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <DebugType>none</DebugType>
 
-    <!-- Build straight into the mod's 1.6/Assemblies folder -->
-    <OutputPath>..\..\1.6\Assemblies\</OutputPath>
+    <!-- Build straight into the mod's 1.X/Assemblies folder -->
+    <OutputPath>..\..\1.7\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>
 
@@ -23,21 +23,5 @@
     <!-- Lets .NET Framework 4.8 projects build on any OS -->
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
   </ItemGroup>
-
-  <!--
-    FALLBACK if the Krafs package for 1.6 can't be restored:
-    delete the Krafs line above and reference your game's DLLs instead, e.g.
-
-    <ItemGroup>
-      <Reference Include="Assembly-CSharp">
-        <HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
-        <Private>False</Private>
-      </Reference>
-      <Reference Include="UnityEngine.CoreModule">
-        <HintPath>C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
-        <Private>False</Private>
-      </Reference>
-    </ItemGroup>
-  -->
 
 </Project>
